@@ -21,7 +21,8 @@
   "asset_regex": "^GE-Proton(?!.*-aarch64(?:\\.|-)).*\\.tar\\.(gz|zst)$",
   "checksum_regex": "^GE-Proton(?!.*-aarch64(?:\\.|-)).*\\.(sha512sum|sha512)$",
   "skip_versions": [
-    "GE-Proton11-1", "GE-Proton11-7", "GE-Proton11-8", "GE-Proton11-9", "GE-Proton11-10", "GE-Proton11-11", "GE-Proton11-12"
+    "GE-Proton11-1", "GE-Proton11-7", "GE-Proton11-8", "GE-Proton11-9", "GE-Proton11-10", "GE-Proton11-11", "GE-Proton11-12",
+    "GE-Proton11-13", "GE-Proton11-14", "GE-Proton11-15", "GE-Proton11-16", "GE-Proton11-17", "GE-Proton11-18", "GE-Proton11-19", "GE-Proton11-20"
   ],
   "support_files": [
     {
